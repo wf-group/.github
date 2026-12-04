@@ -5,5 +5,8 @@ Welcome to the official github home for the wf-group, creators of wfview ham rad
 ## Links to our software 
 
 - [wfview](https://github.com/wf-group/wfview/)
+  - [Website](https://wfview.org/)
+  - [Support Forum](https://forum.wfview.org/)
+  - [GitHub Releases (latest)](https://github.com/wf-group/wfview/releases)
 - [webtranslate](https://github.com/wf-group/webtranslate/)
 
