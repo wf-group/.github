@@ -1,6 +1,6 @@
 # The wf-group
 
-Welcome to the official github home for the wf-group, creators of wfview ham radio software. 
+Welcome to the official github home for the wf-group, creators of wfview™ ham radio software. 
 
 ## Links to our software 
 
@@ -9,4 +9,5 @@ Welcome to the official github home for the wf-group, creators of wfview ham rad
   - [Support Forum](https://forum.wfview.org/)
   - [GitHub Releases (latest)](https://github.com/wf-group/wfview/releases)
 - [webtranslate](https://github.com/wf-group/webtranslate/)
-
+  - [Help us with translations online!](https://wf-group.github.io/webtranslate/)
+- [Handy Scripts](https://github.com/wf-group/scripts/)
