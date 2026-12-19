@@ -11,3 +11,4 @@ Welcome to the official github home for the wf-group, creators of wfview™ ham 
 - [webtranslate](https://github.com/wf-group/webtranslate/)
   - [Help us with translations online!](https://wf-group.github.io/webtranslate/)
 - [Handy Scripts](https://github.com/wf-group/scripts/)
+- [32-bit Qt6 (Windows)](https://github.com/wf-group/qt6-x86)
